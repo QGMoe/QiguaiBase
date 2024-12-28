@@ -1,0 +1,6 @@
+rootProject.name = 'QiguaiBase'
+
+include(':QiguaiLogger')
+
+project(':QiguaiLogger').projectDir = new File(settingsDir, '../QiguaiLogger')
+
